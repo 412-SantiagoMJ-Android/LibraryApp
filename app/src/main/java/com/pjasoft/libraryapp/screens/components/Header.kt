@@ -50,7 +50,7 @@ fun Header(innerPadding: PaddingValues, colors: ColorScheme){
                 modifier = Modifier.weight(1f)
             ) {
                 Text(
-                    text = "Hola Juan",
+                    text = "Hola Santiago",
                     color = colors.onPrimary
                 )
                 Text(
